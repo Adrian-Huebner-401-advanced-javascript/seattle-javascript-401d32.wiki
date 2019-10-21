@@ -49,7 +49,7 @@ server.listen(3000, () => {
 ```json
 // routes.json
 {
-   "/api/": "/$1"
+   "/api/": "/$1",
    "/api/*/*": "/$1/$2"
 }
 ```
