@@ -1,8 +1,29 @@
 # Class Day Six Readings
 
 ## HTTP: The Protocol
+* HTTP: Hypertext Transfer Protocol
 
-## Create Great API: Swagger
+### Helpful Hints, Status Codes:
+
+* 1xx: Informational Messages
+* 2xx: Successful
+  * 202 Accepted
+  * 204 No Content
+  * 205 Reset Content
+  * 206 Partial Content
+* 3xx: Redirection
+  * 301 Moved Permanently
+  * 303 See Other
+  * 304 Not Modified
+* 4xx: Client Error
+  * 400 Bad Request
+  * 401 Unauthorized
+  * 403 Forbidden
+  * 405 Method Not Allowed
+  * 409 Conflict
+* 5xx: Server Error
+  * 501 Not Implemented
+  * 503 Service Unavailable
 
 ## What is RESTful API?
 * API = Application Program Interface
