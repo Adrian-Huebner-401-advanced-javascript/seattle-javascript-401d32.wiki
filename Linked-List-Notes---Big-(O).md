@@ -58,3 +58,45 @@ O(1)
 ## Other Notes
 * Linear Time = for(....){} O(n)
 * Quadratic Time = for(....){for(...)}} O(n^2)
+
+## JavaScript Link Lists
+
+* What are linked lists?
+  * A linear chain of Nodes
+     * Node: Structure containing one `values` and a reference to another node, which is usually called `next`
+  * Usually just contains a property called `head`
+     * `head` is a Node
+
+```js
+
+//Our Node class for a linked list
+class Node {
+  constructor(value){
+     this.value = value;
+     this.next = null;
+  }
+}
+
+//Our LL class is es6 JS
+class LinkedList {
+   constructor(){
+      this.head = null;
+   }
+   // traversing a linked list
+   traverse(){
+      let current = this.head;
+      while(current.next !== null){
+         console.log(current.value);
+         current = current.next;
+      }
+   }
+}
+
+const Node1 = new Node(1);
+
+const ll = new LinkedList();
+
+ll.head = Node(1);
+ll.head.next = new Node(2);
+
+```
